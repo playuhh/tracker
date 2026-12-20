@@ -1374,3 +1374,13 @@ timestamp,apartment,floorplan,floorplan_id,sqft,visible_units,min_rent,median_re
 2026-12-19T17:29:06+00:00,Building A,layout-08d1623c,layout-id-e0ad0f2e,1605,1,"$6,895","$6,895","$6,895",$4.30,$4.30,$4.30,0,0,Immediate
 2026-12-19T17:29:06+00:00,Building A,layout-44d6a8a7,layout-id-f5927771,618,1,"$2,880","$2,880","$2,880",$4.66,$4.66,$4.66,0,0,Immediate
 2026-12-19T17:29:06+00:00,Building A,layout-abdbc2b5,layout-id-fbd88a2b,1080,1,"$4,549","$4,549","$4,549",$4.21,$4.21,$4.21,0,0,Feb 3
+2026-12-20T17:38:14+00:00,Building A,layout-c8361f9b,layout-id-00101e52,709,4,"$3,317","$3,334.50","$3,402",$4.68,$4.70,$4.80,0,0,Immediate
+2026-12-20T17:38:14+00:00,Building A,layout-16a36e86,layout-id-0b68cdf9,767,5,"$3,377","$3,397","$3,412",$4.40,$4.43,$4.45,0,0,Immediate
+2026-12-20T17:38:14+00:00,Building A,layout-5b950e77,layout-id-5fad2ff4,1169,3,"$4,639","$4,654","$4,654",$3.97,$3.98,$3.98,0,0,Jan 12
+2026-12-20T17:38:14+00:00,Building A,layout-4e808094,layout-id-7d97463c,779,2,"$3,407","$3,409.50","$3,412",$4.37,$4.37,$4.38,0,0,Immediate
+2026-12-20T17:38:14+00:00,Building A,layout-9685eb76,layout-id-9b521d42,1549,1,"$6,860","$6,860","$6,860",$4.43,$4.43,$4.43,0,0,Immediate
+2026-12-20T17:38:14+00:00,Building A,layout-adfa2b24,layout-id-a8e61c92,546,1,"$2,960","$2,960","$2,960",$5.42,$5.42,$5.42,0,0,Immediate
+2026-12-20T17:38:14+00:00,Building A,layout-0cd20d37,layout-id-d144e25e,1117,3,"$4,431","$4,584","$4,634",$3.97,$4.10,$4.15,0,0,Immediate
+2026-12-20T17:38:14+00:00,Building A,layout-08d1623c,layout-id-e0ad0f2e,1605,1,"$6,895","$6,895","$6,895",$4.30,$4.30,$4.30,0,0,Immediate
+2026-12-20T17:38:14+00:00,Building A,layout-44d6a8a7,layout-id-f5927771,618,1,"$2,880","$2,880","$2,880",$4.66,$4.66,$4.66,0,0,Immediate
+2026-12-20T17:38:14+00:00,Building A,layout-abdbc2b5,layout-id-fbd88a2b,1080,1,"$4,549","$4,549","$4,549",$4.21,$4.21,$4.21,0,0,Feb 3
